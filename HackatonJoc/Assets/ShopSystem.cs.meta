@@ -1,0 +1,21 @@
+fileFormatVersion: 2
+guid: acc938c8753a40740bac57e0b25939b1
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - shopPanel: {instanceID: 0}
+  - interactionPrompt: {instanceID: 0}
+  - shopTitle: {instanceID: 0}
+  - item1Text: {instanceID: 0}
+  - item2Text: {instanceID: 0}
+  - item3Text: {instanceID: 0}
+  - lei: {instanceID: 0}
+  - waterItem: {fileID: 11400000, guid: cea1de471ba8999478b765a5bc5e20c7, type: 2}
+  - foodItem: {fileID: 11400000, guid: 080bb8c31c3c9884ba841bfd874df8f7, type: 2}
+  - treasureMapItem: {fileID: 11400000, guid: 59a1ee1e363c521479e948ffa8e30d61, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
